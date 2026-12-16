@@ -1,4 +1,4 @@
-# Task 4: Classification with Logistic Regression
+# Classification with Logistic Regression
 
 ## Project Overview
 This project demonstrates binary classification using Logistic Regression on the Breast Cancer Wisconsin dataset. The model predicts whether a tumour is Benign or Malignant based on various features.
